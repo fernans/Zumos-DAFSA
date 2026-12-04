@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# Zumos DAFSA - .gitignore
+# Entries are relative to the repository root and match the on-disk folders.
+# ---------------------------------------------------------------------------
+
+# OS / editor junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+*.log
+
+# Backups, legacy and reference copies (not published)
+old_dev/
+Copia de */
+Backup_old/
+*~
+*.bak
+
+# Third-party installers bundled for the kiosk (not part of the source project)
+soft/
+
+# Large assets (>100 MB each) packaged outside the repo in:
+#   _release_assets\cubensis\Zumos-DAFSA-assets.zip  -> extract at project root
+dev/ipads/Zumos.ipa
+dev/robotBolas/RobotBolas.app.zip
+dev/robotBolas/data/video2_didactico.mp4
+dev/robotBolas/data/video3_didactico.mp4
+dev/robotBolas/data/video4_didactico.mp4
+dev/robotBolas/RobotBolas.app/data/video3_didactico.mp4
+dev/robotBolas/material/animaciones_18jul.zip
+dev/robotBolas/material/h264_22jul.rar
+dev/robotBolas/material/h264_22jul/h264/idycalidad.mp4
+dev/robotBolas/material/h264_22jul/h264/medioambiente.mp4
+dev/robotBolas/material/h264_22jul/h264/produccion.mp4
+dev/robotBolas/material/sonorizados.rar
+dev/robotBolas/material/sonorizados/1-nutricionS2.mov
+dev/robotBolas/material/sonorizados/2-produccion.mov
+dev/robotBolas/material/sonorizados/3-idycalidad.mov
+dev/robotBolas/material/sonorizados/4-medioambiente2.mov
+dev/robotBolas/material/videos_animacion.rar
+dev/robotBolas/material/videos_animaciones_18jul/idycalidad.mp4
+dev/robotBolas/material/wetransfer-d67a32.zip
