@@ -1,0 +1,129 @@
+ZUMOS DAFSA : ROBOT
+====================
+
+Fases de la Aplicación
+-----------------------
+
+(tecla para acceder directamente)
+(archivos de video que reproducirá)
+
+0 : Espera
+
+1 : Iniciar Bienvenida
+    - video1_robot.mov
+    - video1_didactico.mov
+
+2 : Explicación Juego Bolas
+    - bolas_explicacion.mov
+
+3 : Juego Bolas (para volver a jugar, sin pasar por la explicación)
+    - bolas_escaneando.mov
+    - bolas_acierto.mov
+    - bolas_fallo1.mov / bolas_fallo2.mov / bolas_fallo3.mov / bolas_fallo4.mov
+    - bolas_fin.mov
+    - bolas_gracias.mov
+
+4 : Explicación Juego Realidad Aumentada
+    - video2_robot.mov
+    - video2_didactico.mov
+
+5 : Iniciar Juego RA
+
+6 : Videos (antes de jugar con las tablets)
+    - video3_robot.mov
+    - video3_didactico.mov
+
+7 : Videos (antes de jugar con los monitores de actividades -reciclaje-)
+    - video4_robot.mov
+    - video4_didactico.mov
+
+8 : Despedida Final
+    - video_final.mov
+
+(regresa a modo espera : 0 )
+
+
+
+Videos
+-------
+son todos en formato MOV con codec H.264
+los videos de "didactico" son horizontales (1280x800)
+los videos de "robot" son verticales (800x1280)
+se deben situar(sustituir los de ejemplo) en la carpeta /data (respetando los nombres indicados)
+
+La configuración del PC (doble salida de video) es:
+- pantalla principal (didactico) en horizontal, 1280x800
+- pantalla secundaria (robot) en vertical, 800x1280 - situada a la derecha (x=1280, y=0)
+
+
+
+Durante el Juego (bolas)
+-------------------------
+El boton/pulsador se conecta como teclado, enviado la pulsación de "Espacio"
+(realiza el escaneado de las bolas para comprobar los aciertos)
+
+
+
+Comunciación con Juego de RA
+-----------------------------
+El PC del juego de RA deberá conectarse a este PC (robot) por un socket en el puerto 10000
+Se le enviará un carácter/byte:
+  "I" : Iniciar juego  [INIT]
+  "E" : Terminar/Detener juego. [END] (se enviará a cada cambio de estado)
+
+
+
+Calibración (juego Bolas)
+--------------------------
+Se entra/sale del modo de calibración con la tecla C
+(se emplea SOLO la salida del monitor horizontal-didactico)
+(se muestra la imagen de camara a pantalla completa)
+
+Existen 6 huecos donde se detectarán las bolas.
+se seleccionan con las teclas Q, W, E,  A, S, D. (queda resaltado el hueco seleccionado)
+Se mueven con los cursores.
+Se ajusta el tamaño con los cursores + Ctrl
+(en ambos casos, con la tecla Shitf, el paso de tamaño y desplazamiento se incrementa x10)
+
+Existen 8 posibles colores a ser detectados. (8 huecos-memorias de color)
+se selecciona con los números (del 1 al 8) (aparece el nombre del color-memoria seleccionado)
+se captura el color con la tecla ENTER
+(se asignará como valores para el "color seleccionado", lo que vea la camara en el "hueco seleccionado")
+
+Comprobación: tecla Espacio.
+realizará un escaneado de los huecos, buscando cual es el color (segun los valores almacenados) mas parecido.
+(muestra el nombre del color detectado junto a cada hueco)
+
+Umbral de precisión:
+Con las teclas O, P, se ajusta el nivel de diferencia permitido a un hueco, para detectar el color.
+(valor de 0 a 255: 0=ha de ser el color exacto, 255=cualquier color será aceptado como válido)
+[valor por defecto: 48]
+
+
+Colores correctos para cada zumo:
+----------------------------------
+Necesitaré saber que colores serán los correctos para cada zumo.
+ (6 colores por zumo)
+que Colores:
+- Naranja
+- Rosa
+- Verde
+- Azul
+- Negro
+- Amarillo
+- Blanco
+- Rojo
+para que Zumos:
+- ABC Naranja
+- NFC Naranja
+- Nectar Naranja
+- F+L Mediterraneo
+- F+L Melon Sandia
+- F+L Tropical
+- F+L Naranja Mango
+- Agua de Coco
+- Bahamas
+- F+Soja Fresa Platano
+
+
+

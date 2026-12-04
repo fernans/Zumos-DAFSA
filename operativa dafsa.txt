@@ -1,0 +1,97 @@
+En Dafsa hay 3 estaciones de juego:
+2 ORDENADORES:
+1 Ordenador con dos salidas:
+ 	Pantalla donde se ven los videos didácticos (D_h 1280x800) y un mapping sobre un robot (R_v 800x1280_right)
+2. Ordenador para el juego de RA que hace Roberto.
+5 IPADS
+
+El guión de la visita a la sala es el siguiente. Los niños se van a dividir en grupos de 6 y van a ir jugando a cada juego por turnos.
+Espera: (jpg.espera)
+-pausa-
+(1)
+1º La robot da la bienvenida a los niños (R)
+2º Video didáctico (D)
+-pausa-
+(2)
+3ª Juego robot/vitaminas (este es el tuyo)
+	A. Video robot explicando el juego (R) (D=jpg.espera)
+	B. Comienza juego, en la tripa de la robot sale una imagen que corresponde a uno de estos zumos: (R) (D=espera)
+			ABC Naranja 
+			NFC Naranja
+			Néctar Naranja
+			F+L Mediterráneo
+			F+L Melón sandía
+			F+L Tropical
+			F+L Naranja Mango
+			Agua de coco
+			Bahamas
+			F+Soja Fresa y platano
+
+Cada zumo tiene 6 propiedades/vitamina de esta lista que corresponde a un color de bola
+
+			PROTEINAS --> NARANJA
+			VITAMINA A --> ROSA
+			VITAMINA C --> VERDE
+			VITAMINA E --> AZUL
+			SIN AZUCAR--> NEGRA
+			FIBRA--> AMARILLA
+			CALCIO--> BLANCO
+			POTASIO--> ROJO
+
+El que propiedades tiene cada zumo todavía nos lo tienen que pasar (se supone que este lunes pero ya veremos)
+
+El juego es contra-reloj (1 minuto) (R)
+Mientras en la otra pantalla se pone un jpg de fondo(=espera)
+
+Tienen 8 colores para elegir
+Hay que seleccionar 6 de esos 8 colores
+Hay que depositar los 6 colores encima de una mesa con 6 agujeros (El color del agujero es gris para que no se confunda con el blanco o el negro)
+Una vez depositadas las 6 bolas hay que dar a un botón tipo arcade que esta en la mesa
+(arduino=tecla)
+
+Se lanza una animación en la robot como si estuviera escaneando (R) (D=espera)
+	Si han acertado se lanza en la robot una animación de correcto y se vuelve al paso B (en la tripa de la robot sale una imagen que corresponde a uno de estos zumos…)
+	Si fallan se lanza una de entre animación que dice “No es correcto”,
+        en la tipa ponemos una gráfica que diga has acertado N bolas de 6, inténtalo otra vez”
+
+Una vez acabado el tiempo lanzamos una animación de “tu tiempo se ha acabado”, (R)
+en la tipa ponemos una gráfica que diga has acertado N-zumos” (R)
+
+-pausa- (R="gracias por participar") (D=espera)
+C.	Pasa a jugar el grupo 2º se repite el juego (no se guardan puntuaciones ni nada)
+El monitor es el que da paso a repetir juego o a pasar al siguiente paso
+[=> 3B]
+
+(3)
+4ª Video en robot
+Video didáctico
+
+(4)
+-espera-
+6º juego de Realidad Aumentada en la otra pantalla y ordenador, el programa de Roberto si recibe la orden desde tu ordenador para comenzar el juego.
+	El juego de RA va por turnos primero juega un grupo de 6 luego otro y otro.
+	La orden de pasar a un juego nuevo la recibe el ordenador de la RA como orden remota desde el ordenador master (el de la pantalla y robot) 
+
+(5)
+7ºVideo en Robot (R)
+8ªVideo didáctico (D)
+
+(-no.key-)
+9ºJuego en iPads (este en principio, es tuyo también)
+Ha cambiado totalmente con lo que había planteado en un principio (ahora se ha simplificado)
+En la pantalla de juego vemos un tetra brik blanco y 10 frutas alrededor (pendiente de definir que frutas son)
+El juego consiste en arrastrar 3 de esas 10 frutas al tetra brick, como si arrastramos una pegatina. Una vez soltamos la 3ª fruta dentro del tetrabrick suena un ruido como de exprimidora y hay una pequeña animación en plan puf mágico y se hace el zumo. Gráficamente lo que vemos es el tetrabrick con las tres frutas y le hemos puesto aleatoriamente un color de fondo y tiene una etiqueta escrita que pone zumo de Fresa, Manzana y Pera (por ejemplo).
+Según hayas compuesto el zumo saltara una animación u otra en plan gracioso, si por ejemplo has elegido una frutas que tiene mucho hierro saltará una animación en plan “Eres más fuerte que superman…”
+Las propiedades de las frutas las pondremos nosotros
+Por ejemplo naranja:
+Vitamina C   --> 100 unidades
+Potasio --> 20 unidades
+Vitamina A --> 10 unidades
+Una vez hayas completado un zumo vuelves a la pantalla de inicio pero encuentras que solo quedan 7 de las frutas iniciales (las que has gastado ya no estarán disponibles)
+Repites el proceso 2 veces hasta agotar 9 de las 10 frutas; después de la 3ª animación graciosa vas a una pantalla de gracias por participar.
+[inactivo=2min = vuelve al inicio] [al desbloquear/bloquear, vuelve al inicio]
+
+
+(6)
+10. Vídeo final de despedida de la robot. (R) (D=espera)
+

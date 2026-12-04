@@ -1,0 +1,127 @@
+Museo de los Zumos
+===================
+
+Operativa general
+------------------
+
+Un mapping sobre una maqueta de robot hace de presentador y director de las actividades.
+Tiene una pantalla junto a él, para ayudar y reforzar las explicaciones.
+(El paso a la siguiente fase la dará un operador/azafata mediante teclado o similar)
+(al final de cada paso, el robot quedará en loop "reposo")
+
+Estados:
+1.- Reposo.
+     (El robot simplemente está y mira a su alrededor, sin decir nada)
+     (Pantalla en vacio)
+2.- Presentación.
+    El robot da la bienvenida y se presenta a sí mismo. (Pantalla imagenes de apoyo)
+    (fin video en loop, similar a "reposo")
+3.- Explicación 1er juego (Nutrición)
+    El robot da una explicación del 1er juego:
+    [pelotas de colores-alimentos, colocarlas en 4 recipientes y pulsar scanner]
+    (pantalla de apoyo, infografía explicativa del juego)
+4.- Jugando... (1)
+    Robot simplemente mira a su alrededor, sin decir nada.
+    Pantalla de apoyo, muestra el tiempo restante para completar el juego.
+    JUEGO 1: Evento scanner - Robot dice si es correcto o no - pantalla apoyo muestra cantidad de cada alimento detectado.
+5.- Fin del Juego 1.
+    El robot da una explicación final de lo que se ha conseguido/aprendido con este juego.
+6.- Explicacion 2o juego (producción)
+    El robot da una explicación del 2o juego:
+    [ponerse las gorras y situarse frente al "espejo", cambiar de sitio para seguir el orden de producción]
+    (pantalla de apoyo, infografía explicativa del juego)
+7.- Jugando... (2)
+    Robot simplemente mira a su alrededor, sin decir nada.
+    Pantalla de apoyo, muestra el tiempo restante para completar el juego. (y puntos obtenidos)
+    JUEGO 2: Evento "acierto" - Robot dice "correcto" - pantalla de apoyo muestra el aumento de puntuación.
+8.- Fin del juego 2.
+    El robot da una explicación final de lo que se ha conseguido/aprendido con este juego.
+9.- Explicación 3er juego (iPads)(I+D)
+    El robot da una explicación del 3er juego:
+    [usando los iPad, seleccionar la combinación de zumo,envase e impresión que se muestra cada vez]
+    (pantalla de apoyo, infografía explicativa del juego)
+10.- Jugando... (3)
+    Robot simplemente mira a su alrededor, sin decir nada.
+    Pantalla de apoyo, muestra el tiempo restante para completar el juego. (y puntos obtenidos)
+    JUEGO 3: Evento "acierto" - Robot dice "correcto" - pantalla e apoyo muestra el aumento de puntuación.
+11.- Fin del juego 3.
+    El robot da una explicación final de lo que se ha conseguido/aprendido con este juego.
+12.- Despedida.
+    El robot se despide de sus visitantes, invitandolos a que vuelvan con sus amigos.
+    (pantalla de apoyo con logotipos varios)
+13.- Vuelta a estado 1-Reposo.
+
+En todo momento, las teclas disponibles para el operador/azafata serán:
+- Pasar al estado siguiente. (incluso cortando el video/juego en curso)
+- Reiniciar el estado actual. (para volver a dar la explicación) (en juegos, se vuelve al estado anterior -explicación-)
+- Reiniciar la sesión completa. (vuelve al estado 1-Reposo)
+
+
+Juego 1 - Nutrición
+--------------------
+(juego sin tiempo?)
+Los niños depositan pelotas de colores en 4 contenedores.
+(1 pelota por contenedor?)
+Al pulsar el boton se lanza animación de scanner desde el proyector.
+Se captura imagen y se analizan los colores de las pelotas.
+Según cada pelota-color, se suman valores de vitaminas, minerales, etc.
+Lanza evento a robot, con parametro de si es correcto o no.
+
+
+Juego 2 - Producción
+---------------------
+(juego con tiempo - 2 minutos?)
+Los niños se situan frente a la camara/pantalla en espejo.
+Sobre cada codigo detectado (en la gorra) se dibuja un "sombrero"
+(cada niño deberá tener un código único. las fases de producción se asignan aleatoriamente -pueden salir repetidos-)
+Constantemente se ordena (segun horizontal) los valores de los códigos.
+Si son correctos, se envia evento a robot, y se cambian aleatoriamente.
+Cada 30", se cambian los "sombreros" aleatoriamente.
+
+[propuesta, si máximo 6 niños, usar kinect2, y no serán necesarios los códigos AR/gorras]
+
+
+Juego 3 - I+D (iPads)
+----------------------
+(pantalla en espera, sincronizado a que "robot" inicie el juego)
+la pantalla queda dividida en 2 areas.
+en la 1a, se mostrará un zumo "modelo".
+en la 2a, se mostrarán 3 carrousels con las variantes de "zumo/sabor","envase","impresión/logo"
+cuando el niño seleccione los 3 elementos de los carrousels, que concuerdan con el "modelo":
+- se resalta el modelo+sonido, lanza evento al robot.
+al terminarse el tiempo, los iPad muestran pantalla de "fin de juego" [opc: y los puntos obtenidos por ese jugador]
+(al salir de fase 11, vuelven a la pantalla en espera, listos para el siguiente pase)
+
+
+
+Requisitos:
+============
+
+General:
+pc con doble salida (proyector mapping a robot, pantalla de apoyo) y audio.
+conexión de red con el resto de juegos (wifi cerrada) [router dhcp local]
+
+juego1:
+pc con salida proyector, camara en color (fija), y boton pulsador (usb, o a arduino-nano por usb)
+(conectado a pc-robot)
+
+juego2:
+pc con salida a pantalla gigante, camara (al menos bn) de alta resolución (y codigos grandes)
+(conectado a pc-robot)
+
+juego3:
+iPad (o Android), con app iniciada (botones inhabilitados)
+(conectado a pc-robot)
+
+
+
+Tiempos:
+=========
+General: 3d
+Juego1: 4d
+Juego2: 6d
+Juego3: 3d
+TOTAL: 16d (3 semanas + algún margen para pruebas)
+
+
+ 

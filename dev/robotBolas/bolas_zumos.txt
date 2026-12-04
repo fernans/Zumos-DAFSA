@@ -1,0 +1,27 @@
+Se tienen las siguientes bolas (colores):
+0 : Naranja  = Proteinas
+1 : Rosa     = Vitamina A
+2 : Verde    = Vitemina C
+3 : Azul     = Vitamina E
+4 : Negra    = Sin Azucar
+5 : Amarilla = Fibra
+6 : Blanco   = Calcio
+7 : Rojo     = Potasio
+
+
+Se tienen los siguientes zumos:
+0 : ABC Naranja
+1 : NFC Naranja
+2 : Nectar Naranja
+3 : F+L Mediterraneo
+4 : F+L Melon Sandia
+5 : F+L Tropical
+6 : F+L Naranja Mango
+7 : Agua de Coco
+8 : Bahamas
+9 : F+Soja Fresa y Platano
+
+
+Necesito saber para cada zumo,
+que 6 bola-colores le corresponden.
+

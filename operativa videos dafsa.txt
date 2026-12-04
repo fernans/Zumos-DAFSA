@@ -1,0 +1,15 @@
+Funcionamiento robot:
+
+1.- Robot intro nutrición.    (VIDEO1_ROBOT)
+2.- Pantalla vídeo nutrición. (VIDEO1_DIDACTICO)
+3.- Juego bolas.
+4.- Robot intro producción.     (VIDEO2_ROBOT)
+5.- Pantalla vídeo producción.  (VIDEO2_DIDACTICO)
+6.- Juego Realidad Aumentada.
+7.- Robot intro I+D y calidad.     (VIDEO3_ROBOT)
+8.- Pantalla vídeo I+D y calidad.  (VIDEO3_DIDACTICO)
+9.- Juego IPAD.
+10.- Robot intro medio ambiente.      (VIDEO4_ROBOT) ***NUEVO***
+11.- Pantalla vídeo medio ambiente.   (VIDEO4_ROBOT) ***NUEVO***
+12.- Juego monitores + niños reciclaje.
+13.- Despedida robota.                  (VIDEO_FINAL)
